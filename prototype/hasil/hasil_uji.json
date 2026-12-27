@@ -1,0 +1,82 @@
+{
+  "lingkungan": {
+    "python": "3.13.18",
+    "os": "Linux-6.18.44-fc-v5705-x86_64-with-glibc2.39",
+    "catatan": "data simulasi, in-process, latensi DB simulasi 20 ms/pool 20; BUKAN pengukuran SIAKAD UMI"
+  },
+  "U1_audit": {
+    "operasi": 2000,
+    "diterima": 154,
+    "ditolak": 1846,
+    "entri_audit": 154,
+    "cakupan_audit_pct": 100.0,
+    "perubahan_nilai_terkunci_lolos": 0,
+    "rantai_hash_valid": true
+  },
+  "U2_sinkronisasi": {
+    "dengan_event_invalidasi": {
+      "n": 500,
+      "selisih_virtual_s_maks": 0.0,
+      "selisih_virtual_s_rata2": 0.0,
+      "selisih_virtual_s_p95": 0.0,
+      "waktu_dinding_ms_rata2": 0.026
+    },
+    "hanya_TTL_60s": {
+      "n": 500,
+      "selisih_virtual_s_maks": 60.0,
+      "selisih_virtual_s_rata2": 60.0,
+      "selisih_virtual_s_p95": 60.0,
+      "waktu_dinding_ms_rata2": 0.0415
+    }
+  },
+  "U3_beban_dingin": {
+    "pengguna_serentak": 2000,
+    "permintaan": 10000,
+    "p50_s": 0.0,
+    "p95_s": 2.096,
+    "maks_s": 2.142,
+    "galat_pct": 0.0,
+    "cache_hit_pct": 60.0,
+    "durasi_total_s": 4.3
+  },
+  "U3_beban_dingin_10req": {
+    "pengguna_serentak": 2000,
+    "permintaan": 20000,
+    "p50_s": 0.0,
+    "p95_s": 2.053,
+    "maks_s": 2.137,
+    "galat_pct": 0.0,
+    "cache_hit_pct": 80.0,
+    "durasi_total_s": 4.31
+  },
+  "U3_beban_cache_hangat": {
+    "pengguna_serentak": 2000,
+    "permintaan": 10000,
+    "p50_s": 0.0,
+    "p95_s": 0.0,
+    "maks_s": 0.0,
+    "galat_pct": 0.0,
+    "cache_hit_pct": 100.0,
+    "durasi_total_s": 0.22
+  },
+  "U3_pembanding_tanpa_cache": {
+    "pengguna_serentak": 2000,
+    "permintaan": 10000,
+    "p50_s": 2.105,
+    "p95_s": 2.11,
+    "maks_s": 2.111,
+    "galat_pct": 0.0,
+    "cache_hit_pct": null,
+    "durasi_total_s": 10.54
+  },
+  "U4_modifiability": {
+    "perubahan": "batas nilai A 85 -> 80 pada rules.py",
+    "berkas_berubah": [
+      "siakad_nilai/rules.py"
+    ],
+    "modul_lain_berubah": 0,
+    "uji_regresi_lulus": true,
+    "durasi_uji_otomatis_s": 0.07,
+    "catatan": "waktu kerja manusia (target <=4 jam) tidak diukur"
+  }
+}
